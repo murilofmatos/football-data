@@ -1,0 +1,302 @@
+[
+    {
+        "id": 1,
+        "name": "Clube Atlético Mineiro",
+        "nickname": "Atlético-MG",
+        "foundation": "1908-03-25",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Minas Gerais",
+            "abreviation": "MG"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Atletico_mineiro_galo.png"
+    },
+    {
+        "id": 2,
+        "name": "Esporte Clube Bahia",
+        "nickname": "Bahia",
+        "foundation": "1931-01-01",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Bahia",
+            "abreviation": "BA"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/pt/1/19/ECBahia.png"
+    },
+    {
+        "id": 3,
+        "name": "Botafogo de Futebol e Regatas",
+        "nickname": "Botafogo",
+        "foundation": "1904-08-12",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Rio de Janeiro",
+            "abreviation": "RJ"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Botafogo_de_Futebol_e_Regatas_logo.svg"
+    },
+    {
+        "id": 4,
+        "name": "Ceará Sporting Club",
+        "nickname": "Ceará",
+        "foundation": "1914-06-02",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Ceará",
+            "abreviation": "CE"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/pt/8/82/Cear%C3%A1SC.png"
+    },
+    {
+        "id": 5,
+        "name": "Sport Club Corinthians Paulista",
+        "nickname": "Corinthians",
+        "foundation": "1910-09-01",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "São Paulo",
+            "abreviation": "SP"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/pt/b/b3/SC_Corinthians_Paulista_-_logotipo_oficial_da_institui%C3%A7%C3%A3o_2021.png"
+    },
+    {
+        "id": 6,
+        "name": "Cruzeiro Esporte Clube",
+        "nickname": "Cruzeiro",
+        "foundation": "1921-01-02",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Minas Gerais",
+            "abreviation": "MG"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Cruzeiro_Esporte_Clube_2021.svg"
+    },
+    {
+        "id": 7,
+        "name": "Clube de Regatas do Flamengo",
+        "nickname": "Flamengo",
+        "foundation": "1895-11-17",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Rio de Janeiro",
+            "abreviation": "RJ"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Flamengo-RJ_%28BRA%29.svg"
+    },
+    {
+        "id": 8,
+        "name": "Fluminense Football Club",
+        "nickname": "Fluminense",
+        "foundation": "1902-07-21",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Rio de Janeiro",
+            "abreviation": "RJ"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/pt/c/c9/Fluminense_FC_escudo.svg"
+    },
+    {
+        "id": 9,
+        "name": "Fortaleza Esporte Clube",
+        "nickname": "Fortaleza",
+        "foundation": "1918-10-18",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Ceará",
+            "abreviation": "CE"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/4/40/FortalezaEsporteClube.svg"
+    },
+    {
+        "id": 10,
+        "name": "Grêmio Foot-Ball Porto Alegrense",
+        "nickname": "Grêmio",
+        "foundation": "1903-09-15",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Rio Grande do Sul",
+            "abreviation": "RS"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Gremio.svg"
+    },
+    {
+        "id": 11,
+        "name": "Sport Club Internacional",
+        "nickname": "Internacional",
+        "foundation": "1909-04-04",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Rio Grande do Sul",
+            "abreviation": "RS"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Escudo_do_Sport_Club_Internacional.svg"
+    },
+    {
+        "id": 12,
+        "name": "Esporte Clube Juventude",
+        "nickname": "Juventude",
+        "foundation": "1913-06-29",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Rio Grande do Sul",
+            "abreviation": "RS"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/pt/3/33/EC_Juventude_-_escudo_de_2023.svg"
+    },
+    {
+        "id": 13,
+        "name": "Mirassol Futebol Clube",
+        "nickname": "Mirassol",
+        "foundation": "1925-11-09",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "São Paulo",
+            "abreviation": "SP"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/pt/e/ed/Mirassol_Futebol_Clube_novo_escudo.png"
+    },
+    {
+        "id": 14,
+        "name": "Sociedade Esportiva Palmeiras",
+        "nickname": "Palmeiras",
+        "foundation": "1914-08-26",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "São Paulo",
+            "abreviation": "SP"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Palmeiras_logo.svg"
+    },
+    {
+        "id": 15,
+        "name": "Red Bull Bragantino",
+        "nickname": "Red Bull Bragantino",
+        "foundation": "1928-01-08",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "São Paulo",
+            "abreviation": "SP"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/pt/f/f9/Red_Bull_Bragantino_2021.svg"
+    },
+    {
+        "id": 16,
+        "name": "Santos Futebol Clube",
+        "nickname": "Santos",
+        "foundation": "1912-04-14",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "São Paulo",
+            "abreviation": "SP"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Santos_logo.svg"
+    },
+    {
+        "id": 17,
+        "name": "São Paulo Futebol Clube",
+        "nickname": "São Paulo",
+        "foundation": "1930-01-25",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "São Paulo",
+            "abreviation": "SP"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Sao_Paulo_FC_logo.svg"
+    },
+    {
+        "id": 18,
+        "name": "Sport Club do Recife",
+        "nickname": "Sport",
+        "foundation": "1905-05-13",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Pernambuco",
+            "abreviation": "PE"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/pt/1/11/Sport_Club_do_Recife_escudo.svg"
+    },
+    {
+        "id": 19,
+        "name": "Club de Regatas Vasco da Gama",
+        "nickname": "Vasco da Gama",
+        "foundation": "1898-08-21",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Rio de Janeiro",
+            "abreviation": "RJ"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/pt/c/c2/Club_de_Regatas_Vasco_da_Gama.png"
+    },
+    {
+        "id": 20,
+        "name": "Esporte Clube Vitória",
+        "nickname": "Vitória",
+        "foundation": "1899-05-13",
+        "country": {
+            "name": "Brazil",
+            "abreviation": "BRA"
+        },
+        "state": {
+            "name": "Bahia",
+            "abreviation": "BA"
+        },
+        "image": "https://upload.wikimedia.org/wikipedia/pt/b/b8/ECVitoria.svg"
+    }
+]

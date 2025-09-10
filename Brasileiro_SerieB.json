@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Amazonas Futebol Clube",
+    "nickname": "Amazonas",
+    "foundation": "2019-05-23",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Amazonas",
+      "abreviation": "AM"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/f/f5/Amazonas_Futebol_Clube_logo.png"
+  },
+  {
+    "id": 2,
+    "name": "América Futebol Clube",
+    "nickname": "América-MG",
+    "foundation": "1912-04-30",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Minas Gerais",
+      "abreviation": "MG"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/3/36/Am%C3%A9rica_Futebol_Clube_Minas_Gerais_logo.svg"
+  },
+  {
+    "id": 3,
+    "name": "Associação Atlética Ponte Preta",
+    "nickname": "Ponte Preta",
+    "foundation": "1900-08-11",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/1/1a/Pontepreta_logo.svg"
+  },
+  {
+    "id": 4,
+    "name": "Avaí Futebol Clube",
+    "nickname": "Avaí",
+    "foundation": "1923-09-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Santa Catarina",
+      "abreviation": "SC"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/f/f1/Avai_FC_logo.svg"
+  },
+  {
+    "id": 5,
+    "name": "Botafogo Futebol Clube",
+    "nickname": "Botafogo-SP",
+    "foundation": "1918-10-12",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/f/f3/BotafogoFCRB.png"
+  },
+  {
+    "id": 6,
+    "name": "Brusque Futebol Clube",
+    "nickname": "Brusque",
+    "foundation": "1987-10-12",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Santa Catarina",
+      "abreviation": "SC"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/8/89/Brusque_FC_2020.png"
+  },
+  {
+    "id": 7,
+    "name": "Clube de Regatas Brasil",
+    "nickname": "CRB",
+    "foundation": "1912-09-20",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Alagoas",
+      "abreviation": "AL"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/3/37/CRB-AL_2019.png"
+  },
+  {
+    "id": 8,
+    "name": "Centro Sportivo Alagoano",
+    "nickname": "CSA",
+    "foundation": "1913-09-07",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Alagoas",
+      "abreviation": "AL"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/c/c5/CSA_-_AL_2018.png"
+  },
+  {
+    "id": 9,
+    "name": "Chapecoense",
+    "nickname": "Chapecoense",
+    "foundation": "1973-05-10",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Santa Catarina",
+      "abreviation": "SC"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/8/83/Associa%C3%A7%C3%A3o_Chapecoense_de_Futebol_2018.svg"
+  },
+  {
+    "id": 10,
+    "name": "Coritiba Foot Ball Club",
+    "nickname": "Coritiba",
+    "foundation": "1909-10-12",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraná",
+      "abreviation": "PR"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/4/4b/Coritiba_FC_logo_2023.svg"
+  },
+  {
+    "id": 11,
+    "name": "Goiás Esporte Clube",
+    "nickname": "Goiás",
+    "foundation": "1943-04-06",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Goiás",
+      "abreviation": "GO"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/1/18/Goi%C3%A1s_Esporte_Clube_logo.svg"
+  },
+  {
+    "id": 12,
+    "name": "Guarani Futebol Clube",
+    "nickname": "Guarani",
+    "foundation": "1911-04-02",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/b/b2/Guarani_Futebol_Clube_2022.svg"
+  },
+  {
+    "id": 13,
+    "name": "Ituano Futebol Clube",
+    "nickname": "Ituano",
+    "foundation": "1947-05-24",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/c/c0/Ituano_Futebol_Clube_2021.svg"
+  },
+  {
+    "id": 14,
+    "name": "Paysandu Sport Club",
+    "nickname": "Paysandu",
+    "foundation": "1914-02-02",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pará",
+      "abreviation": "PA"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/4/4d/Paysandu_Sport_Club_2021.png"
+  },
+  {
+    "id": 15,
+    "name": "Clube do Remo",
+    "nickname": "Remo",
+    "foundation": "1905-02-05",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pará",
+      "abreviation": "PA"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/e/e6/Clube_do_Remo_2020.png"
+  },
+  {
+    "id": 16,
+    "name": "Grêmio Novorizontino",
+    "nickname": "Novorizontino",
+    "foundation": "2010-03-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/c/c3/Gr%C3%AAmio_Novorizontino_2021.svg"
+  },
+  {
+    "id": 17,
+    "name": "Operário Ferroviário Esporte Clube",
+    "nickname": "Operário-PR",
+    "foundation": "1912-05-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraná",
+      "abreviation": "PR"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/d/d6/Oper%C3%A1rio_Ferrovi%C3%A1rio_EC_2020.png"
+  },
+  {
+    "id": 18,
+    "name": "Sampaio Corrêa Futebol Clube",
+    "nickname": "Sampaio Corrêa",
+    "foundation": "1923-03-25",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Maranhão",
+      "abreviation": "MA"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/2/23/Sampaio_Corr%C3%AAa_FC_2020.png"
+  },
+  {
+    "id": 19,
+    "name": "Vila Nova Futebol Clube",
+    "nickname": "Vila Nova",
+    "foundation": "1943-07-29",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Goiás",
+      "abreviation": "GO"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/6/67/Vila_Nova_Futebol_Clube_2020.svg"
+  },
+  {
+    "id": 20,
+    "name": "Volta Redonda Futebol Clube",
+    "nickname": "Volta Redonda",
+    "foundation": "1976-02-09",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio de Janeiro",
+      "abreviation": "RJ"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/8/80/Volta_Redonda_FC_2021.svg"
+  }
+]

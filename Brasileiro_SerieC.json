@@ -1,0 +1,302 @@
+[
+  {
+    "id": 1,
+    "name": "Ferroviária Futebol S/A",
+    "nickname": "Ferroviária",
+    "foundation": "1950-04-12",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/2/2c/Associa%C3%A7%C3%A3o_Ferrovi%C3%A1ria_de_Esportes_2018.svg"
+  },
+  {
+    "id": 2,
+    "name": "Tombense Futebol Clube",
+    "nickname": "Tombense",
+    "foundation": "1914-09-07",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Minas Gerais",
+      "abreviation": "MG"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/f/fe/Tombense_FC_2021.svg"
+  },
+  {
+    "id": 3,
+    "name": "Londrina Esporte Clube",
+    "nickname": "Londrina",
+    "foundation": "1956-04-05",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraná",
+      "abreviation": "PR"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/c/c2/Londrina_Esporte_Clube_2022.svg"
+  },
+  {
+    "id": 4,
+    "name": "Centro Sportivo Alagoano",
+    "nickname": "CSA",
+    "foundation": "1913-09-07",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Alagoas",
+      "abreviation": "AL"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/c/c5/CSA_-_AL_2018.png"
+  },
+  {
+    "id": 5,
+    "name": "Athletic Club",
+    "nickname": "Athletic",
+    "foundation": "1909-06-27",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Minas Gerais",
+      "abreviation": "MG"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/e/e0/Athletic_Club_SAF_2022.svg"
+  },
+  {
+    "id": 6,
+    "name": "Botafogo Futebol Clube",
+    "nickname": "Botafogo-PB",
+    "foundation": "1931-09-28",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraíba",
+      "abreviation": "PB"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/7/70/Botafogo_Futebol_Clube_PB_2019.svg"
+  },
+  {
+    "id": 7,
+    "name": "São Bernardo Futebol Clube",
+    "nickname": "São Bernardo",
+    "foundation": "2004-12-20",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/3/3a/S%C3%A3o_Bernardo_Futebol_Clube_2017.svg"
+  },
+  {
+    "id": 8,
+    "name": "Ypiranga Futebol Clube",
+    "nickname": "Ypiranga-RS",
+    "foundation": "1924-08-18",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/b/b2/Ypiranga_Futebol_Clube_RS_2020.png"
+  },
+  {
+    "id": 9,
+    "name": "Sociedade Esportiva e Recreativa Caxias do Sul",
+    "nickname": "Caxias",
+    "foundation": "1935-04-10",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/4/4d/SER_Caxias_do_Sul_2021.svg"
+  },
+  {
+    "id": 10,
+    "name": "ABC Futebol Clube",
+    "nickname": "ABC",
+    "foundation": "1915-06-29",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Norte",
+      "abreviation": "RN"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/b/b0/ABC_Futebol_Clube_2021.svg"
+  },
+  {
+    "id": 11,
+    "name": "Figueirense Futebol Clube",
+    "nickname": "Figueirense",
+    "foundation": "1921-06-12",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Santa Catarina",
+      "abreviation": "SC"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/c/c0/Figueirense_FC_2021.svg"
+  },
+  {
+    "id": 12,
+    "name": "Pouso Alegre Futebol Clube",
+    "nickname": "Pouso Alegre",
+    "foundation": "1913-11-15",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Minas Gerais",
+      "abreviation": "MG"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/c/c0/Pouso_Alegre_Futebol_Clube_2022.svg"
+  },
+  {
+    "id": 13,
+    "name": "Floresta Esporte Clube",
+    "nickname": "Floresta",
+    "foundation": "1954-11-09",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Ceará",
+      "abreviation": "CE"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/e/eb/Floresta_Esporte_Clube_2017.svg"
+  },
+  {
+    "id": 14,
+    "name": "Clube Náutico Capibaribe",
+    "nickname": "Náutico",
+    "foundation": "1901-04-07",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pernambuco",
+      "abreviation": "PE"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/8/87/Clube_N%C3%A1utico_Capibaribe_2020.svg"
+  },
+  {
+    "id": 15,
+    "name": "Ferroviário Atlético Clube",
+    "nickname": "Ferroviário",
+    "foundation": "1933-05-09",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Ceará",
+      "abreviation": "CE"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/e/e3/Ferrovi%C3%A1rio_Atl%C3%A9tico_Clube_CE_2018.svg"
+  },
+  {
+    "id": 16,
+    "name": "Sampaio Corrêa Futebol Clube",
+    "nickname": "Sampaio Corrêa",
+    "foundation": "1923-03-25",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Maranhão",
+      "abreviation": "MA"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/2/23/Sampaio_Corr%C3%AAa_FC_2020.png"
+  },
+  {
+    "id": 17,
+    "name": "Associação Desportiva Confiança",
+    "nickname": "Confiança",
+    "foundation": "1936-05-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Sergipe",
+      "abreviation": "SE"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/8/8a/Associa%C3%A7%C3%A3o_Desportiva_Confian%C3%A7a_2021.svg"
+  },
+  {
+    "id": 18,
+    "name": "Clube do Remo",
+    "nickname": "Remo",
+    "foundation": "1905-02-05",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pará",
+      "abreviation": "PA"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/e/e6/Clube_do_Remo_2020.png"
+  },
+  {
+    "id": 19,
+    "name": "Retrô Futebol Clube Brasil",
+    "nickname": "Retrô",
+    "foundation": "2016-02-15",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pernambuco",
+      "abreviation": "PE"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/0/05/Retr%C3%B4_Futebol_Clube_Brasil_2019.png"
+  },
+  {
+    "id": 20,
+    "name": "Associação Cultural e Desportiva Potiguar",
+    "nickname": "Potiguar de Mossoró",
+    "foundation": "1945-02-11",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Norte",
+      "abreviation": "RN"
+    },
+    "image": "https://upload.wikimedia.org/wikipedia/pt/4/4b/Associa%C3%A7%C3%A3o_Cultural_e_Desportiva_Potiguar_2022.svg"
+  }
+]
