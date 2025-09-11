@@ -1,0 +1,1502 @@
+[
+  {
+    "id": 1,
+    "name": "Club Athletico Paulistano",
+    "nickname": "Paulistano",
+    "foundation": "1900-12-29",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 2,
+    "name": "Portuguesa de Desportos",
+    "nickname": "Portuguesa",
+    "foundation": "1920-08-14",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 3,
+    "name": "Bangu Atlético Clube",
+    "nickname": "Bangu",
+    "foundation": "1904-04-17",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio de Janeiro",
+      "abreviation": "RJ"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 4,
+    "name": "Esporte Clube Santo André",
+    "nickname": "Santo André",
+    "foundation": "1967-09-18",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 5,
+    "name": "Santa Cruz Futebol Clube",
+    "nickname": "Santa Cruz",
+    "foundation": "1914-02-03",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pernambuco",
+      "abreviation": "PE"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 6,
+    "name": "América Futebol Clube",
+    "nickname": "America-RJ",
+    "foundation": "1904-09-18",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio de Janeiro",
+      "abreviation": "RJ"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 7,
+    "name": "Clube Atlético Juventus",
+    "nickname": "Juventus-SP",
+    "foundation": "1924-04-20",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 8,
+    "name": "Treze Futebol Clube",
+    "nickname": "Treze",
+    "foundation": "1925-09-07",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraíba",
+      "abreviation": "PB"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 9,
+    "name": "Paraná Clube",
+    "nickname": "Paraná",
+    "foundation": "1989-12-19",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraná",
+      "abreviation": "PR"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 10,
+    "name": "Brasiliense Futebol Clube",
+    "nickname": "Brasiliense",
+    "foundation": "2000-08-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Distrito Federal",
+      "abreviation": "DF"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 11,
+    "name": "Criciúma Esporte Clube",
+    "nickname": "Criciúma",
+    "foundation": "1947-05-13",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Santa Catarina",
+      "abreviation": "SC"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 12,
+    "name": "Olaria Atlético Clube",
+    "nickname": "Olaria",
+    "foundation": "1915-07-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio de Janeiro",
+      "abreviation": "RJ"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 13,
+    "name": "Joinville Esporte Clube",
+    "nickname": "Joinville",
+    "foundation": "1976-01-29",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Santa Catarina",
+      "abreviation": "SC"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 14,
+    "name": "Villa Nova Atlético Clube",
+    "nickname": "Villa Nova-MG",
+    "foundation": "1908-06-28",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Minas Gerais",
+      "abreviation": "MG"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 15,
+    "name": "Esporte Clube XV de Novembro",
+    "nickname": "XV de Piracicaba",
+    "foundation": "1913-11-15",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 16,
+    "name": "Moto Club de São Luís",
+    "nickname": "Moto Club",
+    "foundation": "1937-09-13",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Maranhão",
+      "abreviation": "MA"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 17,
+    "name": "Rio Branco de Andradas Futebol Clube",
+    "nickname": "Rio Branco-SP",
+    "foundation": "1913-08-04",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 18,
+    "name": "América de Natal",
+    "nickname": "América-RN",
+    "foundation": "1915-07-14",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Norte",
+      "abreviation": "RN"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 19,
+    "name": "Uberlândia Esporte Clube",
+    "nickname": "Uberlândia",
+    "foundation": "1922-11-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Minas Gerais",
+      "abreviation": "MG"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 20,
+    "name": "Inter de Limeira",
+    "nickname": "Inter de Limeira",
+    "foundation": "1913-10-05",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 21,
+    "name": "Esporte Clube Pelotas",
+    "nickname": "Pelotas",
+    "foundation": "1908-10-11",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 22,
+    "name": "São José Esporte Clube",
+    "nickname": "São José-SP",
+    "foundation": "1933-08-13",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 23,
+    "name": "River Atlético Clube",
+    "nickname": "River-PI",
+    "foundation": "1946-03-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Piauí",
+      "abreviation": "PI"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 24,
+    "name": "Madureira Esporte Clube",
+    "nickname": "Madureira",
+    "foundation": "1914-08-08",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio de Janeiro",
+      "abreviation": "RJ"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 25,
+    "name": "Campinense Clube",
+    "nickname": "Campinense",
+    "foundation": "1915-04-12",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraíba",
+      "abreviation": "PB"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 26,
+    "name": "Grêmio Esportivo Brasil",
+    "nickname": "Brasil de Pelotas",
+    "foundation": "1911-09-07",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 27,
+    "name": "Americano Futebol Clube",
+    "nickname": "Americano",
+    "foundation": "1914-06-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio de Janeiro",
+      "abreviation": "RJ"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 28,
+    "name": "Caldense",
+    "nickname": "Caldense",
+    "foundation": "1925-09-07",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Minas Gerais",
+      "abreviation": "MG"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 29,
+    "name": "Esporte Clube Noroeste",
+    "nickname": "Noroeste",
+    "foundation": "1910-09-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 30,
+    "name": "Tuna Luso Brasileira",
+    "nickname": "Tuna Luso",
+    "foundation": "1903-01-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pará",
+      "abreviation": "PA"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 31,
+    "name": "Central Sport Club",
+    "nickname": "Central",
+    "foundation": "1919-06-15",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pernambuco",
+      "abreviation": "PE"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 32,
+    "name": "Rio Branco Atlético Clube",
+    "nickname": "Rio Branco-ES",
+    "foundation": "1913-06-21",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Espírito Santo",
+      "abreviation": "ES"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 33,
+    "name": "Clube Esportivo de Bento Gonçalves",
+    "nickname": "Esportivo",
+    "foundation": "1919-08-28",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 34,
+    "name": "Maranhão Atlético Clube",
+    "nickname": "Maranhão",
+    "foundation": "1932-09-24",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Maranhão",
+      "abreviation": "MA"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 35,
+    "name": "Anapolina",
+    "nickname": "Anapolina",
+    "foundation": "1948-01-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Goiás",
+      "abreviation": "GO"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 36,
+    "name": "Sergipe",
+    "nickname": "Sergipe",
+    "foundation": "1909-10-17",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Sergipe",
+      "abreviation": "SE"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 37,
+    "name": "São Caetano",
+    "nickname": "São Caetano",
+    "foundation": "1989-12-04",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 38,
+    "name": "Volta Redonda Futebol Clube",
+    "nickname": "Volta Redonda",
+    "foundation": "1976-02-09",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio de Janeiro",
+      "abreviation": "RJ"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 39,
+    "name": "Comercial Futebol Clube",
+    "nickname": "Comercial-SP",
+    "foundation": "1911-10-10",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 40,
+    "name": "Sociedade Esportiva do Gama",
+    "nickname": "Gama",
+    "foundation": "1975-11-15",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Distrito Federal",
+      "abreviation": "DF"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 41,
+    "name": "Clube Atlético Metropolitano",
+    "nickname": "Metropolitano",
+    "foundation": "2002-01-22",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Santa Catarina",
+      "abreviation": "SC"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 42,
+    "name": "União Agrícola Barbarense Futebol Clube",
+    "nickname": "União Barbarense",
+    "foundation": "1914-11-22",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 43,
+    "name": "Rio Branco Sport Club",
+    "nickname": "Rio Branco-PR",
+    "foundation": "1913-10-13",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraná",
+      "abreviation": "PR"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 44,
+    "name": "Ituano Futebol Clube",
+    "nickname": "Ituano",
+    "foundation": "1947-05-24",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 45,
+    "name": "Sociedade Imperatriz de Desportos",
+    "nickname": "Imperatriz",
+    "foundation": "1962-01-04",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Maranhão",
+      "abreviation": "MA"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 46,
+    "name": "Marcílio Dias",
+    "nickname": "Marcílio Dias",
+    "foundation": "1919-03-17",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Santa Catarina",
+      "abreviation": "SC"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 47,
+    "name": "Uberaba Sport Club",
+    "nickname": "Uberaba",
+    "foundation": "1917-07-15",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Minas Gerais",
+      "abreviation": "MG"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 48,
+    "name": "Mogi Mirim Esporte Clube",
+    "nickname": "Mogi Mirim",
+    "foundation": "1932-02-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 49,
+    "name": "Salgueiro Atlético Clube",
+    "nickname": "Salgueiro",
+    "foundation": "1972-05-23",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pernambuco",
+      "abreviation": "PE"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 50,
+    "name": "Nacional Atlético Clube",
+    "nickname": "Nacional-SP",
+    "foundation": "1919-02-16",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 51,
+    "name": "Confiança",
+    "nickname": "Confiança",
+    "foundation": "1936-05-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Sergipe",
+      "abreviation": "SE"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 52,
+    "name": "São Bento",
+    "nickname": "São Bento",
+    "foundation": "1913-09-14",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "São Paulo",
+      "abreviation": "SP"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 53,
+    "name": "Ceilândia Esporte Clube",
+    "nickname": "Ceilândia",
+    "foundation": "1979-08-25",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Distrito Federal",
+      "abreviation": "DF"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 54,
+    "name": "Ipatinga Futebol Clube",
+    "nickname": "Ipatinga",
+    "foundation": "1998-05-21",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Minas Gerais",
+      "abreviation": "MG"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 55,
+    "name": "ASA de Arapiraca",
+    "nickname": "ASA",
+    "foundation": "1952-09-25",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Alagoas",
+      "abreviation": "AL"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 56,
+    "name": "Itabaiana",
+    "nickname": "Itabaiana",
+    "foundation": "1938-07-10",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Sergipe",
+      "abreviation": "SE"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 57,
+    "name": "Ypiranga de Erechim",
+    "nickname": "Ypiranga-RS",
+    "foundation": "1924-08-18",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 58,
+    "name": "Bragantino Clube do Pará",
+    "nickname": "Bragantino-PA",
+    "foundation": "1975-04-22",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pará",
+      "abreviation": "PA"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 59,
+    "name": "Desportiva Ferroviária",
+    "nickname": "Desportiva",
+    "foundation": "1963-07-17",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Espírito Santo",
+      "abreviation": "ES"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 60,
+    "name": "Anápolis Futebol Clube",
+    "nickname": "Anápolis",
+    "foundation": "1946-05-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Goiás",
+      "abreviation": "GO"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 61,
+    "name": "Barra Mansa Futebol Clube",
+    "nickname": "Barra Mansa",
+    "foundation": "1908-11-15",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio de Janeiro",
+      "abreviation": "RJ"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 62,
+    "name": "Bonsucesso Futebol Clube",
+    "nickname": "Bonsucesso",
+    "foundation": "1913-08-12",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio de Janeiro",
+      "abreviation": "RJ"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 63,
+    "name": "Cianorte Futebol Clube",
+    "nickname": "Cianorte",
+    "foundation": "2002-02-13",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraná",
+      "abreviation": "PR"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 64,
+    "name": "CRAC de Catalão",
+    "nickname": "CRAC",
+    "foundation": "1931-05-13",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Goiás",
+      "abreviation": "GO"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 65,
+    "name": "Dom Bosco",
+    "nickname": "Dom Bosco",
+    "foundation": "1925-01-04",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Mato Grosso",
+      "abreviation": "MT"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 66,
+    "name": "Ferroviário Atlético Clube",
+    "nickname": "Ferroviário-CE",
+    "foundation": "1933-05-09",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Ceará",
+      "abreviation": "CE"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 67,
+    "name": "Friburguense Atlético Clube",
+    "nickname": "Friburguense",
+    "foundation": "1980-03-14",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio de Janeiro",
+      "abreviation": "RJ"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 68,
+    "name": "Globo Futebol Clube",
+    "nickname": "Globo FC",
+    "foundation": "2012-10-18",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Norte",
+      "abreviation": "RN"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 69,
+    "name": "Goianésia Esporte Clube",
+    "nickname": "Goianésia",
+    "foundation": "1955-03-28",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Goiás",
+      "abreviation": "GO"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 70,
+    "name": "Grêmio Maringá",
+    "nickname": "Grêmio Maringá",
+    "foundation": "1961-07-07",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraná",
+      "abreviation": "PR"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 71,
+    "name": "Guarany de Bagé",
+    "nickname": "Guarany de Bagé",
+    "foundation": "1907-04-19",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 72,
+    "name": "Imperatriz",
+    "nickname": "Imperatriz",
+    "foundation": "1962-01-04",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Maranhão",
+      "abreviation": "MA"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 73,
+    "name": "Interporto Futebol Clube",
+    "nickname": "Interporto",
+    "foundation": "1990-07-13",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Tocantins",
+      "abreviation": "TO"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 74,
+    "name": "Jacuipense",
+    "nickname": "Jacuipense",
+    "foundation": "1965-04-21",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Bahia",
+      "abreviation": "BA"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 75,
+    "name": "Lajeadense",
+    "nickname": "Lajeadense",
+    "foundation": "1911-04-23",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 76,
+    "name": "Maringá Futebol Clube",
+    "nickname": "Maringá",
+    "foundation": "2010-07-07",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraná",
+      "abreviation": "PR"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 77,
+    "name": "Mixto Esporte Clube",
+    "nickname": "Mixto",
+    "foundation": "1934-05-20",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Mato Grosso",
+      "abreviation": "MT"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 78,
+    "name": "Nacional de Manaus",
+    "nickname": "Nacional-AM",
+    "foundation": "1913-01-13",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Amazonas",
+      "abreviation": "AM"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 79,
+    "name": "Novo Hamburgo",
+    "nickname": "Novo Hamburgo",
+    "foundation": "1911-05-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 80,
+    "name": "Palmas Futebol e Regatas",
+    "nickname": "Palmas",
+    "foundation": "1997-01-31",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Tocantins",
+      "abreviation": "TO"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 81,
+    "name": "Parnahyba Sport Club",
+    "nickname": "Parnahyba",
+    "foundation": "1913-05-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Piauí",
+      "abreviation": "PI"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 82,
+    "name": "Passo Fundo",
+    "nickname": "Passo Fundo",
+    "foundation": "1986-01-10",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 83,
+    "name": "Patrocinense",
+    "nickname": "Patrocinense",
+    "foundation": "1954-03-19",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Minas Gerais",
+      "abreviation": "MG"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 84,
+    "name": "Penarol Atlético Clube",
+    "nickname": "Penarol",
+    "foundation": "1947-08-08",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Amazonas",
+      "abreviation": "AM"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 85,
+    "name": "Real Noroeste Capixaba Futebol Clube",
+    "nickname": "Real Noroeste",
+    "foundation": "2008-04-09",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Espírito Santo",
+      "abreviation": "ES"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 86,
+    "name": "Rio Branco Football Club",
+    "nickname": "Rio Branco-AC",
+    "foundation": "1919-06-08",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Acre",
+      "abreviation": "AC"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 87,
+    "name": "Rio Negro",
+    "nickname": "Rio Negro",
+    "foundation": "1913-11-13",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Amazonas",
+      "abreviation": "AM"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 88,
+    "name": "Rondoniense Social Clube",
+    "nickname": "Rondoniense",
+    "foundation": "2007-06-11",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rondônia",
+      "abreviation": "RO"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 89,
+    "name": "São Francisco Futebol Clube",
+    "nickname": "São Francisco-PA",
+    "foundation": "1929-10-30",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pará",
+      "abreviation": "PA"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 90,
+    "name": "São Raimundo Esporte Clube",
+    "nickname": "São Raimundo-AM",
+    "foundation": "1918-11-18",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Amazonas",
+      "abreviation": "AM"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 91,
+    "name": "Serra Futebol Clube",
+    "nickname": "Serra",
+    "foundation": "1930-07-24",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Espírito Santo",
+      "abreviation": "ES"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 92,
+    "name": "Sete de Dourados",
+    "nickname": "Sete de Dourados",
+    "foundation": "1994-09-07",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Mato Grosso do Sul",
+      "abreviation": "MS"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 93,
+    "name": "Sinop Futebol Clube",
+    "nickname": "Sinop",
+    "foundation": "1977-01-16",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Mato Grosso",
+      "abreviation": "MT"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 94,
+    "name": "Sousa Esporte Clube",
+    "nickname": "Sousa",
+    "foundation": "1991-07-10",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Paraíba",
+      "abreviation": "PB"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 95,
+    "name": "Tocantinópolis Esporte Clube",
+    "nickname": "Tocantinópolis",
+    "foundation": "1989-01-01",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Tocantins",
+      "abreviation": "TO"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 96,
+    "name": "União Esporte Clube",
+    "nickname": "União Rondonópolis",
+    "foundation": "1973-06-05",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Mato Grosso",
+      "abreviation": "MT"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 97,
+    "name": "Veranópolis Esporte Clube Recreativo e Cultural",
+    "nickname": "Veranópolis",
+    "foundation": "1992-01-15",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Rio Grande do Sul",
+      "abreviation": "RS"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 98,
+    "name": "Vitória da Conquista",
+    "nickname": "Vitória da Conquista",
+    "foundation": "2005-01-21",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Bahia",
+      "abreviation": "BA"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 99,
+    "name": "Águia de Marabá Futebol Clube",
+    "nickname": "Águia de Marabá",
+    "foundation": "1982-01-22",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Pará",
+      "abreviation": "PA"
+    },
+    "image": "https://exemplo.com"
+  },
+  {
+    "id": 100,
+    "name": "Atlético Acreano",
+    "nickname": "Atlético-AC",
+    "foundation": "1952-04-27",
+    "country": {
+      "name": "Brazil",
+      "abreviation": "BRA"
+    },
+    "state": {
+      "name": "Acre",
+      "abreviation": "AC"
+    },
+    "image": "https://exemplo.com"
+  }
+]
